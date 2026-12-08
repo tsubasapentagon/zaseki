@@ -1,0 +1,6 @@
+{
+  "name": "Seating Chart Planner",
+  "description": "Interactive drag-and-drop seating chart application tailored for event planners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
